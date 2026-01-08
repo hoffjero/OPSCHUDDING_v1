@@ -1,0 +1,121 @@
+[
+  {
+    "id": "avoidance_normal_1",
+    "tensionId": "avoidance",
+    "mode": "normal",
+    "type": "question",
+    "text": "Wat is het gesprek dat je uitstelt omdat het gedoe geeft?"
+  },
+  {
+    "id": "avoidance_hard_1",
+    "tensionId": "avoidance",
+    "mode": "hard",
+    "type": "decision",
+    "text": "Stop met fixen. Kies één ding dat je deze week NIET meer oplost."
+  },
+
+  {
+    "id": "leadership_normal_1",
+    "tensionId": "leadership_silence",
+    "mode": "normal",
+    "type": "question",
+    "text": "Wat laat jij toe door niks te zeggen?"
+  },
+  {
+    "id": "leadership_hard_1",
+    "tensionId": "leadership_silence",
+    "mode": "hard",
+    "type": "agreement",
+    "text": "In het eerstvolgende MT benoem jij het harde punt in één zin. Zonder uitleg."
+  },
+
+  {
+    "id": "decision_normal_1",
+    "tensionId": "decision_poverty",
+    "mode": "normal",
+    "type": "decision",
+    "text": "Welke keuze stel je uit omdat je bang bent om fout te zitten?"
+  },
+  {
+    "id": "decision_hard_1",
+    "tensionId": "decision_poverty",
+    "mode": "hard",
+    "type": "decision",
+    "text": "Kies vandaag: A of B. Geen C. Schrijf het op en communiceer het."
+  },
+
+  {
+    "id": "responsibility_normal_1",
+    "tensionId": "responsibility_shift",
+    "mode": "normal",
+    "type": "question",
+    "text": "Wie wacht op jouw besluit terwijl jij wacht op het hunne?"
+  },
+  {
+    "id": "responsibility_hard_1",
+    "tensionId": "responsibility_shift",
+    "mode": "hard",
+    "type": "agreement",
+    "text": "Vandaag spreek je één persoon aan. Niet mailen. Niet overleggen. Zeggen."
+  },
+
+  {
+    "id": "theater_normal_1",
+    "tensionId": "team_theater",
+    "mode": "normal",
+    "type": "question",
+    "text": "Welke waarheid kennen jullie allemaal, maar zegt niemand hardop?"
+  },
+  {
+    "id": "theater_hard_1",
+    "tensionId": "team_theater",
+    "mode": "hard",
+    "type": "agreement",
+    "text": "Begin de volgende meeting met: 'Waar doen we alsof?' En zwijg 10 seconden."
+  },
+
+  {
+    "id": "growth_normal_1",
+    "tensionId": "growth_as_excuse",
+    "mode": "normal",
+    "type": "question",
+    "text": "Wat los je op met meer omzet dat je eigenlijk nu al moet oplossen?"
+  },
+  {
+    "id": "growth_hard_1",
+    "tensionId": "growth_as_excuse",
+    "mode": "hard",
+    "type": "decision",
+    "text": "Stop één week met verkopen. Kijk wat er overblijft. Dat is de kern."
+  },
+
+  {
+    "id": "conflict_normal_1",
+    "tensionId": "conflict_denial",
+    "mode": "normal",
+    "type": "question",
+    "text": "Met wie heb je al maanden 'geen probleem' terwijl jullie elkaar ontwijken?"
+  },
+  {
+    "id": "conflict_hard_1",
+    "tensionId": "conflict_denial",
+    "mode": "hard",
+    "type": "agreement",
+    "text": "Zeg tegen die persoon: 'Ik merk dat we om elkaar heen draaien. Wat speelt er?' Vandaag."
+  },
+
+  {
+    "id": "value_normal_1",
+    "tensionId": "unclear_value",
+    "mode": "normal",
+    "type": "question",
+    "text": "Als je drie klanten moet weigeren, welke zouden dat zijn?"
+  },
+  {
+    "id": "value_hard_1",
+    "tensionId": "unclear_value",
+    "mode": "hard",
+    "type": "decision",
+    "text": "Schrap één dienst van je website. Niet 'pauzeren'. Schrappen. Nu."
+  }
+]

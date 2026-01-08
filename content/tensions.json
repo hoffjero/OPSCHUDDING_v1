@@ -1,0 +1,58 @@
+[
+  {
+    "id": "avoidance",
+    "name": "Vermijding",
+    "mirror": "Dit gaat niet over het probleem. Dit gaat over wat je ontwijkt.",
+    "keywords": ["druk", "chaos", "brandjes", "te weinig tijd", "ad hoc", "overload"],
+    "patterns": ["geen tijd", "komt niet toe", "altijd gedoe"]
+  },
+  {
+    "id": "leadership_silence",
+    "name": "Leiderschapsstilte",
+    "mirror": "Dit blijft bestaan omdat jij stil blijft.",
+    "keywords": ["team", "mt", "gedoe", "ruis", "cultuur", "eilandjes"],
+    "patterns": ["ze moeten", "zij doen", "mijn mensen"]
+  },
+  {
+    "id": "decision_poverty",
+    "name": "Besluitarmoede",
+    "mirror": "Je probleem is niet complex. Je kiest niet.",
+    "keywords": ["strategie", "focus", "prioriteiten", "richting", "twijfel"],
+    "patterns": ["we weten niet", "lastig kiezen", "alle opties"]
+  },
+  {
+    "id": "responsibility_shift",
+    "name": "Verantwoordelijkheidsschuiven",
+    "mirror": "Je wacht tot iemand anders het oplost.",
+    "keywords": ["eigenaarschap", "aanspreken", "accountability"],
+    "patterns": ["iemand moet", "ze zouden", "als zij nou"]
+  },
+  {
+    "id": "team_theater",
+    "name": "Teamtoneel",
+    "mirror": "Jullie praten, maar jullie zeggen niks.",
+    "keywords": ["workshop", "sessies", "overleg", "alignment"],
+    "patterns": ["we hebben al", "veel besproken", "iedereen vindt"]
+  },
+  {
+    "id": "growth_as_excuse",
+    "name": "Groei als excuus",
+    "mirror": "Groei is hier verdoving. Niet het doel.",
+    "keywords": ["groei", "sales", "marketing", "pipeline", "leads"],
+    "patterns": ["we moeten groeien", "meer omzet", "targets"]
+  },
+  {
+    "id": "conflict_denial",
+    "name": "Conflict-ontkenning",
+    "mirror": "Dit is conflict. Alleen noemen jullie het anders.",
+    "keywords": ["frictie", "gedoe", "spanningen", "toxisch"],
+    "patterns": ["stroef", "irritatie", "langs elkaar heen"]
+  },
+  {
+    "id": "unclear_value",
+    "name": "Onduidelijke waarde",
+    "mirror": "Niemand durft te kiezen waar jullie voor staan.",
+    "keywords": ["positionering", "propositie", "onderscheid", "klanten"],
+    "patterns": ["voor iedereen", "breed", "we doen veel"]
+  }
+]

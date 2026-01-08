@@ -1,36 +1,158 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OPSCHUDDING – De Spiegel
 
-## Getting Started
+Een confronterende spiegel die jouw "probleemvraag" herkadert naar het onderliggende spanningsveld en je één simpele interventie geeft.
 
-First, run the development server:
+**Niet om je gelijk te geven. Om je wakker te maken.**
+
+## Quickstart
 
 ```bash
+# Installeer dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Open in browser
+open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Hoe het werkt
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Input** – Je voert je probleem in zoals je het aan jezelf verkoopt
+2. **Ontregeling** – Een korte punchline confronteert je
+3. **Benoeming** – Het onderliggende spanningsveld wordt benoemd
+4. **Keuze** – Je kiest: wegkijken, gesprek aangaan, of schuren
+5. **Instrument** – Je krijgt één interventie: een vraag, besluit, of afspraak
+6. **Contact** – Optioneel: plan een gesprek met OPSCHUDDING
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- **Next.js 14+** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Lokale JSON content** (geen database)
+- **Optioneel: OpenAI** (achter feature flag)
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structuur
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+/app
+  page.tsx              # Hoofdflow (single page)
+  layout.tsx            # Root layout met fonts
+  globals.css           # Tailwind + custom styles
+  /components           # UI componenten
+  /lib
+    types.ts            # TypeScript types
+    rules.ts            # Rules engine
+    copy.ts             # UI teksten
+    openai.ts           # Optionele AI integratie
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+/content
+  tensions.json         # 8 spanningsvelden
+  interventions.json    # 16 interventies
 
-## Deploy on Vercel
+/__tests__
+  rules.test.ts         # Unit tests voor rules engine
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Content Aanpassen
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Spanningsvelden toevoegen/wijzigen
+
+Bewerk `/content/tensions.json`:
+
+```json
+{
+  "id": "nieuwe_spanning",
+  "name": "Nieuwe Spanning",
+  "mirror": "De confronterende spiegel-zin.",
+  "keywords": ["woord1", "woord2"],
+  "patterns": ["patroon in zinnen", "ander patroon"]
+}
+```
+
+**Velden:**
+- `id` – Unieke identifier (snake_case)
+- `name` – Korte naam voor display
+- `mirror` – De confronterende zin die getoond wordt
+- `keywords` – Losse woorden die matchen (1 punt per match)
+- `patterns` – Zinsdelen die matchen (2 punten per match)
+
+### Interventies toevoegen/wijzigen
+
+Bewerk `/content/interventions.json`:
+
+```json
+{
+  "id": "spanning_normal_1",
+  "tensionId": "spanning_id",
+  "mode": "normal",
+  "type": "question",
+  "text": "De interventie tekst."
+}
+```
+
+**Velden:**
+- `id` – Unieke identifier
+- `tensionId` – Moet matchen met een tension.id
+- `mode` – `"normal"` of `"hard"` (intensiteit)
+- `type` – `"question"`, `"decision"`, of `"agreement"`
+- `text` – De daadwerkelijke interventie
+
+**Let op:** Zorg dat elke spanning minimaal 1 `normal` en 1 `hard` interventie heeft.
+
+### UI Teksten aanpassen
+
+Bewerk `/app/lib/copy.ts` voor alle UI teksten.
+
+## Rules Engine
+
+De rules engine matcht user input aan spanningsvelden:
+
+1. Input wordt genormaliseerd (lowercase, punctuatie verwijderd)
+2. Elk spanningsveld krijgt een score:
+   - Keywords: +1 punt per match
+   - Patterns: +2 punten per match
+3. Hoogste score wint
+4. Bij geen matches: fallback naar "Vermijding"
+
+### Testen
+
+```bash
+npm test
+```
+
+## OpenAI Integratie (Optioneel)
+
+De app werkt standaard met de deterministische rules engine. Optioneel kun je AI-powered matching inschakelen:
+
+1. Maak een `.env.local` bestand:
+```env
+NEXT_PUBLIC_USE_AI=true
+OPENAI_API_KEY=sk-...
+```
+
+2. Herstart de development server
+
+**Let op:** De app werkt altijd, ook zonder API key. AI is een opt-in verbetering.
+
+## Design Principes
+
+- **Minimaal** – Zwart/wit, veel witruimte
+- **Confronterend** – Kort, scherp, geen validatie
+- **Ritueel** – Pauzes, korte regels, stilte
+
+## Scripts
+
+```bash
+npm run dev     # Development server
+npm run build   # Production build
+npm run start   # Production server
+npm run lint    # ESLint check
+npm test        # Run tests
+```
+
+## Licentie
+
+Proprietary – OPSCHUDDING

@@ -1,0 +1,70 @@
+You are a senior product engineer + UX writer. Build an MVP web app called "OPSCHUDDING – De Spiegel".
+Goal: a confrontational mirror that reframes the user's stated problem into the likely underlying tension, then gives ONE simple intervention.
+Tone: Dutch, short, sharp, no coaching language, no validation, no fluff. Confront first, help second.
+
+TECH (prefer, but keep it simple):
+- Next.js (App Router) + TypeScript
+- Tailwind CSS
+- No database for MVP
+- Local JSON rules for "tensions" and "interventions"
+- Optional: OpenAI call behind a feature flag (off by default). If no API key, app must still work deterministically via rules.
+
+CORE UX FLOW (max 6 screens, can be 1 page with steps):
+1) Input: user enters "Wat is volgens jou het probleem?"
+2) Disruption: immediate short punchline response (always)
+3) Naming: choose exactly ONE underlying "spanningsveld" (tension) with a blunt statement
+4) Choice: user picks 1 of 3 commitments:
+   - "Ik kijk weg" => end
+   - "Ik ga het gesprek aan" => show intervention
+   - "Ik wil dat dit schuurt" => show stronger intervention
+5) Instrument: show ONE intervention (one question / one decision / one agreement) + "Zeg dit letterlijk. Zonder uitleg."
+6) Optional: Offer a CTA to contact OPSCHUDDING (no spam). Just a link/button.
+
+CONTENT:
+- Create a /content folder with markdown or JSON:
+  - tensions.json (at least 8 tensions)
+  - interventions.json (at least 16 interventions, mapped to tensions + intensity)
+  - copy.md (all UI text)
+Rules engine:
+- Analyze input with simple heuristics (keywords, patterns) to pick tension.
+- If multiple matches, pick the highest score, else fallback to "Vermijding".
+- For each tension, pick an intervention based on commitment choice.
+
+DESIGN:
+- Minimal, lots of whitespace, black/white, strong typography.
+- No cute icons. No gradients.
+- Components: Stepper, TextArea, Primary/Secondary buttons, Card for outputs.
+- Make it feel like a "ritual": silence, pauses, short lines.
+
+DELIVERABLES:
+- Working app with clean structure
+- README with setup + how to add tensions/interventions
+- Include sample content in Dutch matching the OPSCHUDDING tone
+- Include basic unit tests for the rules engine (optional but nice)
+
+Start by scaffolding the project, then implement the content layer, then rules engine, then UI flow.
+Be decisive: do not ask me questions; make reasonable assumptions and move forward.
+
+
+
+-----
+
+Aanbevolen Repo-structuur (MVP)
+/docs
+  01-PRD.md
+  02-UX-FLOW.md
+  03-TONE-OF-VOICE.md
+  04-DESIGN-SYSTEM.md
+  05-COPY-DECK.md
+  06-TENSIONS.md
+  07-INTERVENTIONS.md
+/content
+  tensions.json
+  interventions.json
+  copy.md
+/app
+  page.tsx
+  components/...
+  lib/rules.ts
+  lib/types.ts
+README.md
